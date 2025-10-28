@@ -1,0 +1,23 @@
+body{
+    background-color:rgb(8, 227, 247);
+}
+h1{
+    text-align: center;
+}
+ 
+
+img{
+     display: block;
+     margin: auto;
+     margin: auto;
+}
+div.contain{
+    text-align: center;
+}
+ul.sakshi{
+    display: inline-block;
+    text-align:left;
+}
+.byy{
+      
+}
